@@ -1,6 +1,12 @@
 <?php
 
 return [
+    'page_title' => 'Konferencijos',
+    'title' => 'Antraštė',
+    'date' => 'Konferencijos data',
+    'address' => 'Adresas',
+    'empty' => 'Konferencijų nėra',
+
     'seed' => [
         [
             'title' => 'PHP konferencija',
