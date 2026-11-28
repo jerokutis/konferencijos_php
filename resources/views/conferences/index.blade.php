@@ -29,11 +29,17 @@
                         <a href="{{ route('conferences.show', $conference) }}">
                             {{ __('conferences.view') }}
                         </a>
+
+                        @auth
+                            <a href="{{ route('conferences.edit', $conference) }}">
+                                {{ __('conferences.edit') }}
+                            </a>
+                        @endauth
                     </td>
                 </tr>
             @empty
                 <tr>
-                    <td colspan="4">{{ __('$conferences.empty') }}</td>
+                    <td colspan="4">{{ __('conferences.empty') }}</td>
                 </tr>
             @endforelse
         </tbody>

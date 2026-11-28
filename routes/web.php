@@ -20,6 +20,12 @@ Route::middleware('auth')->group(function () {
     Route::post('/conferences', [ConferenceController::class, 'store'])
         ->name('conferences.store');
 
+    Route::get('/conferences/{conference}/edit', [ConferenceController::class, 'edit'])
+        ->name('conferences.edit');
+
+    Route::put('/conferences/{conference}', [ConferenceController::class, 'update'])
+        ->name('conferences.update');
+
     Route::post('/logout', [AuthController::class, 'destroy'])->middleware('auth')->name('logout');
 });
 

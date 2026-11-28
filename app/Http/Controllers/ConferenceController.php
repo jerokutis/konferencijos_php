@@ -34,4 +34,15 @@ class ConferenceController extends Controller
 
         return to_route('conferences.index');
     }
+
+    public function edit(Conference $conference): View
+    {
+        return view('conferences.edit', compact('conference'));
+    }
+
+    public function update(Conference $conference, ConferenceRequest $request): RedirectResponse
+    {
+        $conference->update($request->validated());
+        return to_route('conferences.index');
+    }
 }

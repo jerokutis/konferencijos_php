@@ -13,6 +13,8 @@ return [
     'create' => 'Nauja konferencija',
     'save' => 'Pridėti',
     'cancel' => 'Atšaukti',
+    'edit' => 'Redaguoti',
+    'update' => 'Išsaugoti pakeitimus',
 
     'seed' => [
         [
