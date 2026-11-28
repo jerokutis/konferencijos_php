@@ -10,6 +10,9 @@ return [
     'actions' => 'Veiksmai',
     'view' => 'Peržiūrėti',
     'back' => 'Grįžti į sąrašą',
+    'create' => 'Nauja konferencija',
+    'save' => 'Pridėti',
+    'cancel' => 'Atšaukti',
 
     'seed' => [
         [

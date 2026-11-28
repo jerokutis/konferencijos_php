@@ -10,5 +10,9 @@ return [
     'attributes' => [
         'email' => 'el. paštas',
         'password' => 'slaptažodis',
+        'title' => 'antraštė',
+        'description' => 'aprašas',
+        'conference_date' => 'konferencijos_data',
+        'address' => 'adresas',
     ],
 ];

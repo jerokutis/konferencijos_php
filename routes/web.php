@@ -7,13 +7,21 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [ConferenceController::class, 'index'])
     ->name('conferences.index');
 
-Route::get('/conferences/{conference}', [ConferenceController::class, 'show'])
-    ->name('conferences.show');
-
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'create'])->name('login');
 
     Route::post('/login', [AuthController::class, 'store'])->name('login.store');
 });
 
-Route::post('/logout', [AuthController::class, 'destroy'])->middleware('auth')->name('logout');
+Route::middleware('auth')->group(function () {
+    Route::get('/conferences/create', [ConferenceController::class, 'create'])
+        ->name('conferences.create');
+
+    Route::post('/conferences', [ConferenceController::class, 'store'])
+        ->name('conferences.store');
+
+    Route::post('/logout', [AuthController::class, 'destroy'])->middleware('auth')->name('logout');
+});
+
+Route::get('/conferences/{conference}', [ConferenceController::class, 'show'])
+    ->name('conferences.show');

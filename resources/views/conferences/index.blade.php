@@ -3,6 +3,13 @@
 @section('content')
     <h1>{{ __('conferences.page_title') }}</h1>
 
+    @auth
+        <p>
+            <a href="{{ route('conferences.create') }}">
+                {{ __('conferences.create') }}
+            </a>
+        </p>
+    @endauth
     <table>
         <thead>
             <tr>
