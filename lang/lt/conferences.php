@@ -1,0 +1,18 @@
+<?php
+
+return [
+    'seed' => [
+        [
+            'title' => 'PHP konferencija',
+            'description' => 'Konferencija apie PHP programavimą.',
+            'conference_date' => '2027-02-21',
+            'address' => 'Vilnius, Žimrūnų g. 132',
+        ],
+        [
+            'title' => 'Javascript konferencija',
+            'description' => 'Konferencija apie JavaScript programavimą.',
+            'conference_date' => '2027-02-25',
+            'address' => 'Vilnius, Vilniaus universitetas',
+        ],
+    ],
+];
