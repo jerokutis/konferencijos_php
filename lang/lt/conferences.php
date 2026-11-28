@@ -6,6 +6,10 @@ return [
     'date' => 'Konferencijos data',
     'address' => 'Adresas',
     'empty' => 'Konferencijų nėra',
+    'description' => 'Aprašas',
+    'actions' => 'Veiksmai',
+    'view' => 'Peržiūrėti',
+    'back' => 'Grįžti į sąrašą',
 
     'seed' => [
         [

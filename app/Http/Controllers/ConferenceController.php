@@ -13,4 +13,9 @@ class ConferenceController extends Controller
 
         return view('conferences.index', compact('conferences'));
     }
+
+    public function show(Conference $conference): View
+    {
+        return view('conferences.show', compact('conference'));
+    }
 }

@@ -9,6 +9,7 @@
                 <th scope="col">{{ __('conferences.title') }}</th>
                 <th scope="col">{{ __('conferences.date') }}</th>
                 <th scope="col">{{ __('conferences.address') }}</th>
+                <th scope="col">{{ __('conferences.actions') }}</th>
             </tr>
         </thead>
         <tbody>
@@ -17,10 +18,15 @@
                     <td>{{ $conference->title }}</td>
                     <td>{{ $conference->conference_date->format('Y-m-d') }}</td>
                     <td>{{ $conference->address }}</td>
+                    <td>
+                        <a href="{{ route('conferences.show', $conference) }}">
+                            {{ __('conferences.view') }}
+                        </a>
+                    </td>
                 </tr>
             @empty
                 <tr>
-                    <td colspan="3">{{ __('$conferences.empty') }}</td>
+                    <td colspan="4">{{ __('$conferences.empty') }}</td>
                 </tr>
             @endforelse
         </tbody>
