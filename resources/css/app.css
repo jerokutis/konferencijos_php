@@ -1,1 +1,5 @@
 @import 'bootstrap/dist/css/bootstrap.css';
+
+.conference-form {
+    max-width: 640px;
+}
