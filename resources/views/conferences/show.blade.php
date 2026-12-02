@@ -3,20 +3,20 @@
 @section('title', $conference->title)
 
 @section('content')
-    <h1>{{ $conference->title }}</h1>
+    <h1 class="mb-4">{{ $conference->title }}</h1>
 
-    <dl>
+    <dl class="mb-4">
         <dt>{{ __('conferences.date') }}</dt>
-        <dd>{{ $conference->conference_date->format('Y-m-d') }}</dd>
+        <dd class="mb-3">{{ $conference->conference_date->format('Y-m-d') }}</dd>
 
         <dt>{{ __('conferences.address') }}</dt>
-        <dd>{{ $conference->address }}</dd>
+        <dd class="mb-3">{{ $conference->address }}</dd>
 
         <dt>{{ __('conferences.description') }}</dt>
-        <dd>{{ $conference->description }}</dd>
+        <dd class="text-break">{{ $conference->description }}</dd>
     </dl>
 
-    <a href="{{ route('conferences.index') }}">
+    <a class="btn btn-outline-secondary" href="{{ route('conferences.index') }}">
         {{ __('conferences.back') }}
     </a>
 @endsection
