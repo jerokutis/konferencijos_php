@@ -18,6 +18,7 @@ class ConferenceRequest extends FormRequest
             'description' => ['required', 'string', 'max:10000'],
             'conference_date' => ['required', 'date_format:Y-m-d'],
             'address' => ['required', 'string', 'max:255'],
+            'capacity' => ['required', 'integer', 'min:1', 'max:100000'],
         ];
     }
 }

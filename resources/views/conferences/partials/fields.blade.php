@@ -59,3 +59,23 @@
     <p class="invalid-feedback">{{ $message }}</p>
     @enderror
 </div>
+
+<div class="mb-3">
+    <label class="form-label" for="capacity">
+        {{ __('conferences.capacity') }}
+    </label>
+    <input
+        id="capacity"
+        name="capacity"
+        type="number"
+        class="form-control @error('capacity') is-invalid @enderror"
+        value="{{ old('capacity', $conference->capacity) }}"
+        min="1"
+        max="100000"
+        step="1"
+        required
+    >
+    @error('capacity')
+        <p class="invalid-feedback">{{ $message }}</p>
+    @enderror
+</div>
