@@ -6,7 +6,7 @@
     <h1>{{ $conference->title }}</h1>
 
     <dl>
-        <dt>{{ __('conference.date') }}</dt>
+        <dt>{{ __('conferences.date') }}</dt>
         <dd>{{ $conference->conference_date->format('Y-m-d') }}</dd>
 
         <dt>{{ __('conferences.address') }}</dt>
