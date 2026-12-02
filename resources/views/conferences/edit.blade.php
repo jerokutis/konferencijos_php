@@ -3,9 +3,10 @@
 @section('title', __('conferences.edit'))
 
 @section('content')
-    <h1>{{ __('conferences.edit') }}</h1>
+    <h1 class="mb-4">{{ __('conferences.edit') }}</h1>
 
     <form
+        class="conference-form"
         action="{{ route('conferences.update', $conference) }}"
         method="POST"
     >
@@ -14,11 +15,11 @@
 
         @include('conferences.partials.fields')
 
-        <button type="submit">
+        <button class="btn btn-primary me-3" type="submit">
             {{ __('conferences.update') }}
         </button>
 
-        <a href="{{ route('conferences.index') }}">
+        <a class="btn btn-outline-secondary" href="{{ route('conferences.index') }}">
             {{ __('conferences.cancel') }}
         </a>
     </form>
