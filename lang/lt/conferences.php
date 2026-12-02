@@ -15,6 +15,11 @@ return [
     'cancel' => 'Atšaukti',
     'edit' => 'Redaguoti',
     'update' => 'Išsaugoti pakeitimus',
+    'delete' => 'Šalinti',
+    'delete_title' => 'Pašalinti konferenciją?',
+    'delete_message' => 'Ar tikrai norite pašalinti?',
+    'delete_confirm' => 'Taip',
+    'close' => 'Atšaukti',
 
     'seed' => [
         [

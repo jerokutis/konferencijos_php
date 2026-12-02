@@ -26,6 +26,9 @@ Route::middleware('auth')->group(function () {
     Route::put('/conferences/{conference}', [ConferenceController::class, 'update'])
         ->name('conferences.update');
 
+    Route::delete('/conferences/{conference}', [ConferenceController::class, 'destroy'])
+        ->name('conferences.destroy');
+
     Route::post('/logout', [AuthController::class, 'destroy'])->middleware('auth')->name('logout');
 });
 

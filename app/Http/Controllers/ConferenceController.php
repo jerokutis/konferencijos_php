@@ -45,4 +45,10 @@ class ConferenceController extends Controller
         $conference->update($request->validated());
         return to_route('conferences.index');
     }
+
+    public function destroy(Conference $conference): RedirectResponse
+    {
+        $conference->delete();
+        return to_route('conferences.index');
+    }
 }

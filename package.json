@@ -1,19 +1,18 @@
 {
-    "$schema": "https://www.schemastore.org/package.json",
+    "name": "konferencijos-php",
     "private": true,
-    "type": "module",
     "scripts": {
-        "build": "vite build",
-        "dev": "vite"
+        "dev": "mix",
+        "watch": "mix watch",
+        "build": "mix --production"
+    },
+    "dependencies": {
+        "bootstrap": "5.3.8"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.0.0",
-        "concurrently": "^10.0.3",
-        "laravel-vite-plugin": "^3.1",
-        "tailwindcss": "^4.0.0",
-        "vite": "^8.0.0"
-    },
-    "optionalDependencies": {
-        "@laravel/multiplex": "^0.4.1"
+        "autoprefixer": "^10.4.20",
+        "laravel-mix": "6.0.49",
+        "postcss-import": "^16.1.0",
+        "webpack": "5.105.0"
     }
 }
