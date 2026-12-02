@@ -24,7 +24,7 @@ class ConferenceController extends Controller
     public function create(): View
     {
         return view('conferences.create', [
-            'conference' => new Conference(),
+            'conference' => new Conference,
         ]);
     }
 
@@ -43,12 +43,14 @@ class ConferenceController extends Controller
     public function update(Conference $conference, ConferenceRequest $request): RedirectResponse
     {
         $conference->update($request->validated());
+
         return to_route('conferences.index');
     }
 
     public function destroy(Conference $conference): RedirectResponse
     {
         $conference->delete();
+
         return to_route('conferences.index');
     }
 }
